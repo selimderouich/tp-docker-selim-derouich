@@ -390,10 +390,3 @@ docker volume ls
 
 ---
 
-## Problèmes rencontrés
-
-- **VM très lente au début** (installation d'Ubuntu bloquée, petits gels) : l'hyperviseur de Windows (Hyper-V / Intégrité de la mémoire) gênait VirtualBox. Je l'ai désactivé, puis j'ai redémarré le PC.
-- **Clavier en QWERTY** dans Ubuntu : j'ai ajouté la disposition française dans les paramètres.
-- **`permission denied`** avec `docker run hello-world` : j'ai ajouté mon utilisateur au groupe docker (`sudo usermod -aG docker $USER` puis `newgrp docker`).
-- **`curl` introuvable** : il n'est pas installé par défaut sur Ubuntu, je l'ai installé avec `sudo apt install curl`.
-- **Docker Hub** : mon compte est lié à Google, donc pas de mot de passe. `docker login` a utilisé la connexion par code dans le navigateur.
